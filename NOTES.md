@@ -1,7 +1,11 @@
-Batch Resize 1.0.0, the first release.
+Batch Resize 1.0.1 polishes the first release.
 
-- Resize any number of photos at once from the gallery, the photo picker, a folder, your screenshots or the Share menu.
-- See the new total size before you start, measured on your own photos, and compare before and after on any photo.
-- Six ways to set the size, presets, JPEG, WebP, PNG and AVIF, crop or pad to a shape, and photo info controls.
-- Runs in the background with the screen off, with Pause and Cancel, and carries on after a restart.
-- No internet access, no adverts, no tracking. Android 10 or later.
+- Before and after: the dividing line stays lined up with the result when you zoom in.
+- File-size target: the slider gives the common sizes (100 KB to 1 MB) most of its length, and huge photos are done much faster in this mode.
+- Replacing originals is safer: the right permission is asked for, and if a replace ever fails part-way the original is put straight back.
+- Android 14 "selected photos" access opens straight away, with Allow more to add photos.
+- Starting a new batch while one is running takes you to the running one instead of replacing it.
+- Speed and time left are right after a pause or restart, and status bar icons follow the app's light or dark look.
+- Clearer reasons when a photo can't be done, and a "Reading photos" card for long lists.
+
+Installs over 1.0.0 and keeps everything.
