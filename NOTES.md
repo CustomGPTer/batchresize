@@ -1,12 +1,8 @@
-Batch Resize 1.0.2 — accuracy and reliability update.
+Batch Resize 1.0.3 — new look.
 
-- The size estimate now appears straight away when you open the settings screen (it could fail to show the first time).
-- Gallery photos stored sideways are measured upright, so sizes and estimates for portrait photos are exact.
-- Wide-colour photos keep their colours when Colour fix is off.
-- Skip if bigger now judges the finished file, photo info included.
-- Before/after compare shows when a photo would be skipped.
-- Choosing the gallery again starts a fresh selection (Allow more keeps your picks).
-- Share all sends the first 300 photos and points you to Save ZIP for more.
-- A quick pause and resume can no longer remove files from the next run.
+- New app icon: three photos getting smaller with a gold resize arrow.
+- New opening screen built around the icon: the picture resizes up, gold outlines ripple out and warm light fills the screen.
+- The start screen on Android 10 to 16 now shows the new icon, so it flows straight into the opening screen.
+- New themed icon for Android 13+ when your phone uses themed icons.
 
 Installs over the earlier version and keeps everything.
