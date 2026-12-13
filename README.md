@@ -12,11 +12,40 @@
 
 Batch Resize shrinks any number of photos at once. Pick from your gallery, a folder or the Share menu, see the new total size before you start, then let it run, even with the screen off. Six ways to set the size, JPEG, WebP, PNG and AVIF, and no internet access at all.
 
-- Six ways to set the size: percent, longest side, exact size, fit in a box, megapixels or a file-size target
-- A live estimate of the new total, measured on your own photos
-- JPEG, WebP, PNG and AVIF, crop or pad to a shape, remove location details
-- Runs in the background with the screen off; picks up where it stopped
-- No internet access, no adverts, no tracking
+### Choosing photos
+
+- **Gallery:** Albums with their sizes, all photos, sort biggest first, newest, oldest or by name, and filter by size, date or type.
+- **Drag to select:** Hold a photo and drag across the grid to select a whole run at once.
+- **Photo picker:** Use Android's own picker instead and Batch Resize never sees the rest of your gallery.
+- **Folders:** Shrink everything in a folder, with or without its subfolders.
+- **Share menu:** Share photos from any app straight into Batch Resize and resize them in one tap with your last settings.
+- **Screenshots tile:** A Quick Settings tile that opens today's screenshots, ready to shrink.
+
+### Sizes and formats
+
+- **Six ways to size:** Percent, longest side, exact width and height, fit in a box, megapixels, or a file-size target such as under 500 KB.
+- **Presets:** WhatsApp, email, Instagram 1080, web 1920, 4K, print A4 at 300 dpi, half size and under 500 KB, plus your own.
+- **Formats:** Keep each photo's own type, or save as JPEG, WebP, PNG or AVIF (AVIF on phones that support it).
+- **Quality:** One slider, with a plain-English note on what each level looks like.
+- **Shape:** Trim to a shape such as 1:1 or 4:5, or pad with a colour or a soft blurred copy of the photo so nothing is cut off.
+- **File names:** Keep the name with _resized on the end, or build your own from the name, number, size and date.
+
+### Quality
+
+- **Sharper shrinking:** A high-quality resizing method, with a light sharpen afterwards so small photos stay crisp.
+- **Colour fix:** Wide-colour photos are converted to standard colour, so they don't look washed out on other phones.
+- **Upright every time:** Photos are turned the right way up, so they never arrive sideways.
+- **Never bigger:** Photos already small enough are skipped, and nothing is ever made larger than it was.
+- **Before and after:** A full-screen comparison with a slider and pinch zoom, on any photo in the batch.
+
+### Running a batch
+
+- **Screen off:** Keeps working in the background with Pause and Cancel in the notification.
+- **Picks up where it stopped:** Progress is saved as it goes, so a call, crash or restart loses nothing.
+- **Looks after your phone:** Waits if the phone gets hot or the battery drops under 15%, then carries on by itself.
+- **Huge photos:** Photos of 100 megapixels and more are read at a reduced size, so they never run the phone out of memory.
+- **Results:** The space saved, every photo listed, Share all, and Save as ZIP.
+- **History:** Every batch kept, to run again on the same photos or with the same settings.
 
 ## Download the Batch Resize APK
 
