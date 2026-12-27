@@ -46,6 +46,7 @@ Batch Resize shrinks any number of photos at once. Pick from your gallery, a fol
 - **Huge photos:** Photos of 100 megapixels and more are read at a reduced size, so they never run the phone out of memory.
 - **Results:** The space saved, every photo listed, Share all, and Save as ZIP.
 - **History:** Every batch kept, to run again on the same photos or with the same settings.
+- **Eleven languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese. Pick one in Settings > Language, or choose Automatic to follow your phone.
 
 ## Download the Batch Resize APK
 
